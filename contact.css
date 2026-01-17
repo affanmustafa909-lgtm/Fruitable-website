@@ -1,0 +1,477 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Spartan', sans-serif;
+}
+
+#border {
+    margin-left: 80px;
+    margin-right: 80px;
+    padding: 15px;
+    background-color: rgb(76, 184, 18);
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border: 0;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.top {
+    display: flex;
+    justify-content: space-around;
+}
+
+.border-a {
+    margin-right: 20px;
+}
+
+.border-a .fa-location-dot {
+    color: gold;
+}
+
+.border-b .fa-envelope {
+    color: gold;
+}
+
+
+
+
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 80px;
+    padding-top: 20px;
+    background-color: white;
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+.fruit h1 {
+    color: green;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#navbar li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+
+#navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: gray;
+}
+
+#navbar li a:hover,
+#navbar li a.always {
+    color: green;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-a {
+    padding: 0 10px;
+    position: relative;
+}
+
+.search-a a {
+    border: 2px solid gold;
+    border-radius: 25px;
+    padding: 10px;
+
+}
+
+.search a i {
+    font-size: 20px;
+}
+
+.search-b {
+    padding: 0 10px;
+    position: relative;
+}
+
+.search-c {
+    padding: 0 10px;
+    position: relative;
+}
+
+
+#contact1 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.contact {
+    background-image: url(./FruitAble/img/cart-page-header-img.jpg);
+    height: 30vh;
+    width: 100%;
+    background-size: cover;
+}
+
+.contact-heading {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.contact-heading h1 {
+    font-weight: 800;
+    font-size: 30px;
+    color: white;
+    padding-bottom: 10px;
+}
+
+.contact-heading p {
+    color: #81c408;
+    cursor: pointer;
+}
+
+.contact-heading span {
+    color: white;
+}
+
+
+
+
+
+.touch {
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: rgb(225, 225, 225);
+}
+
+.get {
+    text-align: center;
+    padding: 20px;
+}
+
+.get h1 {
+    font-size: 30px;
+    color: #81c408;
+}
+
+.get button {
+    color: #81c408;
+    border: 0;
+    background-color: rgb(225, 225, 225);
+    font-size: 20px;
+}
+
+.location {
+    padding-top: 30px;
+}
+
+.location iframe {
+    border-radius: 15px;
+}
+
+.form {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.name {
+    padding: 20px;
+}
+
+.name input {
+    padding-left: 10px;
+    margin-right: 90px;
+    padding-right: 80%;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border: 0;
+    border-radius: 10px;
+}
+
+.massage {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.massage textarea {
+    padding-top: 10px;
+    padding-left: 5px;
+    margin-left: 20px;
+    padding-right: 20%;
+    border: 0;
+    border-radius: 10px;
+}
+
+.submita {
+    border: 1px solid gold;
+    background-color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    margin-left: 15px;
+}
+
+.submita button {
+    color: green;
+    font-weight: 600;
+    background-color: white;
+
+}
+
+.submita button:hover,
+.submita:hover {
+    background-color: gold;
+    color: white;
+}
+
+.address {
+    padding-left: 15px;
+    padding-right: 70px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.address .fa-location-dot {
+    color: #81c408;
+    padding: 15px;
+}
+
+.mail {
+    padding-left: 15px;
+    padding-right: 70px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.mail .fa-envelope {
+    color: #81c408;
+    padding: 15px;
+}
+
+.telephone {
+    padding-left: 15px;
+    padding-right: 70px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.telephone .fa-phone {
+    color: #81c408;
+    padding: 15px;
+}
+
+
+
+
+
+
+/* Footer */
+
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer {
+    background-color: #747d88;
+    color: aliceblue;
+    margin-top: 50px;
+}
+
+.section-p1 {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+footer .col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.col p {
+    font-size: 18px;
+}
+
+.col h6 {
+    padding-top: 30px;
+    font-size: 20px;
+}
+
+.col h6 span {
+    color: #81c408;
+    cursor: pointer;
+}
+
+
+
+footer h1 {
+    font-size: 25px;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+
+.read button {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 40px;
+    border: 1px solid gold;
+    color: green;
+    font-weight: 700;
+    background-color: #747d88;
+}
+
+.right {
+    padding-top: 50px;
+}
+
+.right span {
+    color: green
+}
+
+.read button:hover,
+.read :hover {
+    background-color: gold;
+    color: white;
+}
+
+footer a {
+    font-size: 13px;
+    text-decoration: none;
+    color: #c3c3c3;
+    margin-bottom: 10px;
+}
+
+
+footer img {
+    margin: 10px 0 15px 0;
+}
+
+footer .col a {
+    font-size: 20px;
+}
+
+footer .col a:hover,
+footer a:hover {
+    color: gold;
+}
+
+.search-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding-top: 30px;
+}
+
+.fruit2 h1 {
+    color: #81c408;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.fruit2 p {
+    color: gold;
+    font-size: 20px;
+}
+
+
+
+
+
+.main-search{
+    display: flex;
+    position: relative;
+}
+.onesearch input{
+    border-radius: 30px;
+    padding-left: 20px;
+    padding-right: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border:1px solid white;
+}
+.searchbutton button{
+    border-radius: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 12px;
+    border: 0;
+    position: absolute;
+    left: 80%;
+    background-color: #81c408;
+    color: white;
+
+}
+
+
+
+
+
+.bottom-search {
+    display: flex;
+    justify-content: space-around;
+}
+
+.search-1 a i {
+    padding: 12px;
+    border: 1px solid gold;
+    border-radius: 20px;
+
+}
+
+.bottom-search .fa-twitter {
+    margin-right: 12px;
+    color: gold;
+}
+
+.bottom-search .fa-facebook-f {
+    margin-right: 12px;
+    color: gold;
+}
+
+.bottom-search .fa-youtube {
+    color: gold;
+    margin-right: 12px;
+}
+
+.bottom-search .fa-linkedin-in {
+    color: gold;
+}
+
+.search-1 a i:hover,
+.search-1 a:hover {
+    color: black;
+}
+
+
